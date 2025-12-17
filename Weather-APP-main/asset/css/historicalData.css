@@ -1,0 +1,7 @@
+   body { font-family: Arial; padding: 20px; background: #eef6f9; }
+    h2 { color: #004d66; }
+    input, select, button { padding: 6px; margin: 5px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+    th, td { padding: 8px; border: 1px solid #ccc; text-align: center; }
+    #chart { margin-top: 20px; height: 300px; background: #fff; border: 1px solid #ccc; }
+    #seasonalSummary { margin-top: 20px; background: #fff; padding: 10px; border: 1px solid #ccc; }
